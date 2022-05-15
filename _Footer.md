@@ -1,1 +1,1 @@
-My footer
+[[Home|Home]] | [Nuget](https://www.nuget.org/packages/FluentSetups/) | Copyright © 2017-2022 ConsoLovers
